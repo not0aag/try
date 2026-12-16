@@ -1,0 +1,89 @@
+/* Colours from the palette of alengeorge.me and the profile header (scripts/draw.py). */
+@font-face {
+  font-family: "Galmuri7";
+  src: url("/try/fonts/galmuri7-latin.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  --ink: #1e0e0d;
+  --ink-2: #2b1514;
+  --ink-3: #3a1c1f;
+  --line: #5e2d26;
+  --text: #fff4e6;
+  --muted: #c9b7a6;
+  --dim: #9f8178;
+  --sun: #ffab3f;
+  --sun-2: #ff8a2a;
+  --coral: #f08a5d;
+  --rose: #f58bbd;
+  --plum: #6e3554;
+  --sand: #e9e1d4;
+  --ok: #ffd36b;
+  --bad: #c44a3a;
+  --pixel: "Galmuri7", ui-monospace, monospace;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--ink); }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: var(--sun); text-underline-offset: 2px; }
+a:hover { color: var(--ok); }
+
+h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.25; letter-spacing: 0.02em; }
+h1 { font-size: 32px; margin: 0 0 8px; }
+h2 { font-size: 24px; margin: 32px 0 8px; }
+h3 { font-size: 16px; margin: 24px 0 8px; color: var(--sun); }
+
+p { margin: 0 0 12px; }
+code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
+code { background: var(--ink-3); padding: 1px 5px; border-radius: 3px; }
+
+button, select, input { font: inherit; color: inherit; }
+
+button {
+  background: var(--ink-3);
+  border: 2px solid var(--line);
+  border-radius: 0;
+  padding: 6px 14px;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+button:hover:not(:disabled) { border-color: var(--sun); }
+button:active:not(:disabled) { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--ink); }
+button:disabled { opacity: 0.5; cursor: default; }
+button.go { background: var(--sun-2); border-color: var(--sun); color: var(--ink); }
+button.go:hover:not(:disabled) { background: var(--sun); border-color: var(--ok); }
+
+select, input[type="number"], input[type="text"], input[type="date"], input[type="time"] {
+  background: var(--ink-2);
+  border: 2px solid var(--line);
+  padding: 5px 8px;
+  border-radius: 0;
+  max-width: 100%;
+}
+input[type="range"] { accent-color: var(--sun); width: 100%; height: 40px; margin: 0; }
+input[type="checkbox"] { accent-color: var(--sun); width: 18px; height: 18px; vertical-align: -3px; }
+
+:focus-visible { outline: 2px solid var(--ok); outline-offset: 2px; }
+
+.panel { background: var(--ink-2); border: 2px solid var(--ink-3); padding: 14px; }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.stack > * + * { margin-top: 12px; }
+canvas, svg, img { max-width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
