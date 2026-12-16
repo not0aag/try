@@ -1,0 +1,22 @@
+# not0aag/umbra at 9c7d39c20c279a1083dcf10c9926a46f12797a77, cargo build --release --locked
+$ umbra where 2024-04-08 --lat 45.50 --lon -73.57 --ephemeris de421-2017-2030.bsp
+2024-04-08 18:17:15.4  total    γ +0.3431  mag 1.0565  at  25°17.4′N 104°07.7′W  4m27.9s  197 km wide
+At  45°30.0′N  73°34.2′W: total eclipse, magnitude 1.002, 100.0% of the Sun covered
+  partial begins (C1)     18:14:21.5 UT   Sun alt  48.5°  az 210.1°
+  totality begins (C2)    19:26:45.4 UT   Sun alt  40.1°  az 232.4°
+  maximum                 19:27:27.0 UT   Sun alt  40.0°  az 232.6°
+  totality ends (C3)      19:28:08.3 UT   Sun alt  39.9°  az 232.8°
+  partial ends (C4)       20:36:46.3 UT   Sun alt  29.4°  az 249.1°
+  totality lasts 1m22.8s
+$ umbra where 2026-08-12 --lat 40.42 --lon -3.70 --ephemeris de421-2017-2030.bsp
+2026-08-12 17:45:50.3  total    γ +0.8977  mag 1.0386  at  65°13.4′N  25°12.9′W  2m18.1s  293 km wide
+At  40°25.2′N   3°42.0′W: partial eclipse, magnitude 0.999, 100.0% of the Sun covered
+  partial begins (C1)     17:36:39.7 UT   Sun alt  17.7°  az 274.6°
+  maximum                 18:32:17.5 UT   Sun alt   7.2°  az 283.3°
+  partial ends (C4)       19:24:25.1 UT   Sun alt  -2.3°  az 291.7°  (Sun below horizon)
+$ umbra where 2024-04-08 --lat -33.87 --lon 151.21 --ephemeris de421-2017-2030.bsp
+2024-04-08 18:17:15.4  total    γ +0.3431  mag 1.0565  at  25°17.4′N 104°07.7′W  4m27.9s  197 km wide
+At  33°52.2′S 151°12.6′E: partial eclipse, magnitude 0.108, 4.2% of the Sun covered
+  partial begins (C1)     16:42:51.6 UT   Sun alt -43.6°  az 114.9°  (Sun below horizon)
+  maximum                 17:02:40.0 UT   Sun alt -39.8°  az 110.7°  (Sun below horizon)
+  partial ends (C4)       17:22:42.7 UT   Sun alt -35.9°  az 106.8°  (Sun below horizon)

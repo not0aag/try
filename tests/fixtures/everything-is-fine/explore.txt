@@ -1,0 +1,20 @@
+# not0aag/everything-is-fine at 995633626e59c49fc88f35eb29a2153dc9457746, cargo build --release --locked
+$ fine explore --seeds 1000
+0 of 1000 seeds failed (371.66ms, 4 threads).
+$ fine explore --seeds 1000 --bug stale-read --nodes 3 --chaos high
+305 of 1000 seeds failed (159.78ms, 4 threads).
+  seed 1: no order of the 48 operations on key 0 up to 9.657s matches what clients saw
+  seed 7: no order of the 99 operations on key 2 up to 18.126s matches what clients saw
+  seed 15: no order of the 34 operations on key 0 up to 11.356s matches what clients saw
+  seed 18: no order of the 28 operations on key 1 up to 4.191s matches what clients saw
+  seed 21: no order of the 13 operations on key 1 up to 2.724s matches what clients saw
+  seed 26: no order of the 18 operations on key 2 up to 8.438s matches what clients saw
+  seed 33: no order of the 52 operations on key 1 up to 5.638s matches what clients saw
+  seed 35: no order of the 57 operations on key 1 up to 11.966s matches what clients saw
+  seed 40: no order of the 70 operations on key 0 up to 18.737s matches what clients saw
+  seed 43: no order of the 58 operations on key 2 up to 10.304s matches what clients saw
+  ... and 295 more
+$ fine explore --seeds 1000 --bug forget-vote --nodes 3 --chaos high
+2 of 1000 seeds failed (186.41ms, 4 threads).
+  seed 544: two leaders in term 22: n0 and n2 (at 10.453s)
+  seed 781: two leaders in term 27: n2 and n0 (at 17.563s)

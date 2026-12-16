@@ -1,0 +1,13 @@
+# not0aag/everything-is-fine at 995633626e59c49fc88f35eb29a2153dc9457746, cargo build --release --locked
+$ fine shrink --seed 54159 --bug forget-vote --chaos high --svg shrink-54159.svg
+seed 54159: 136 faults cut to 6 in 27 runs
+
+   1    0.314s  n0 is migrated to a cheaper instance mid-sentence.
+   2    0.475s  n0 comes back with its disk intact and no memory of the last few seconds.
+   3    1.221s  A network engineer "tidies up" the switch between {n0,n4} and {n1,n2,n3}.
+   4    1.428s  The status page stays green while a bad route cuts off {n0,n2,n3,n4} and {n1}.
+   5    1.582s  n3 is restarted by an over-eager deploy script.
+   6    1.624s  n3 comes back with its disk intact and no memory of the last few seconds.
+
+35 entries committed, 34 of 37 client operations answered, 3 elections, 51 of 584 messages lost.
+Everything is not fine: two leaders in term 2: n1 and n0 (at 1.641s).

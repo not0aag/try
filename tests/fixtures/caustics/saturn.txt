@@ -1,0 +1,10 @@
+# not0aag/caustics at e28f01a5403a094e3a29d923bd4bc312e3b5ae79, cargo build --release --locked
+$ caustics design saturn.png --grid 128 -o out
+block       100 x 100 mm, 2.00 to 3.92 mm thick
+steepest    3.1 degrees
+transport   59 steps, 1.49% of the light misplaced, 0.34 s
+not a gradient  0.175% of the slope field
+parallel    error 4.4%, SSIM 0.984 against what the block was designed for, 99.6% of the light lands
+sunlight    error 18.0%, SSIM 0.870 against the picture
+            the picture blurred by the Sun's 6.0 pixel disc scores 17.8%, SSIM 0.876
+traced      0.38 s

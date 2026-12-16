@@ -1,0 +1,15 @@
+# not0aag/deja-view at cf0492c13d40af752443779ab23b89be06318ae0, cargo build --release --locked
+$ dejaview compare coffee-edited.png coffee.jpg
+coffee-edited.png is part of coffee.jpg (36% of it); coffee.jpg is 1.7x larger, mirrored, turned 5 degrees right
+  55 matching corners; 94% of the textured tiles agree
+$ dejaview compare cameraman-crop.png cameraman.jpg
+cameraman-crop.png is part of cameraman.jpg (9% of it)
+  113 matching corners; 100% of the textured tiles agree
+$ dejaview compare rocket-screenshot.jpg rocket.jpg
+rocket.jpg is part of rocket-screenshot.jpg (28% of it); rocket-screenshot.jpg is 1.2x smaller, 22% of the shared part differs
+  180 matching corners; 78% of the textured tiles agree
+$ dejaview compare chelsea-caption.jpg chelsea.jpg
+chelsea-caption.jpg and chelsea.jpg are the same picture; 20% of the shared part differs
+  561 matching corners; 80% of the textured tiles agree
+$ dejaview compare astronaut-caption.jpg cameraman-caption.jpg
+astronaut-caption.jpg and cameraman-caption.jpg do not share a picture

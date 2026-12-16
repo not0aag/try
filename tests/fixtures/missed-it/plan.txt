@@ -1,0 +1,22 @@
+# not0aag/missed-it at bf0ee54a0f1b511cc1e6111a4e165c4cfd5f8cca, cargo build --release --locked
+# CARTA's GTFS feed from gocarta/gtfs at 06d176e, unzipped into carta/
+$ missed-it plan carta --date 2026-12-14 --from 814 --to 2225 --at 10:00
+M.L.King Blvd. & Palmetto-0 (814) to Dodson & Bragg (2225), leaving 10:00 on 2026-12-14
+Delays are simulated, not observed: 2000 runs, seed 1; buses leave the first stop 90 s late on average, gain 1 s per scheduled minute and spread 25 s per root minute, scale 1.
+
+1. planned with a 2.0 min buffer: best bet, and the fastest on paper
+   scheduled 10:44, median 10:47, 90% by 10:50, 99% by 10:55; everything as planned in 100% of runs
+     walk 6.0 min to M.L.King Blvd. & Fairview-0 (817)
+     10:08 route 4 toward EASTGATE HAMILTON PL from M.L.King Blvd. & Fairview-0 (817), off at 10:15 Bailey & Willow-0 (2117)
+     walk 6.6 min to Willow & Oak-1 (393)
+     10:34 route 10 toward AVONDALE GLENWOOD UTC from Willow & Oak-1 (393), off at 10:44 Dodson Ave & Infantry St-0 (2260)
+     walk 0.4 min to Dodson & Bragg (2225)
+     change 1: 13 min of slack on paper, made in 100% of runs
+2. planned with no buffer: fastest on paper
+   scheduled 10:44, median 10:50, 90% by 11:23, 99% by 11:28; everything as planned in 60% of runs
+     walk 4.8 min to 10th & Baldwin-1 (1001)
+     10:11 route 13 toward DOWNTOWN from 10th & Baldwin-1 (1001), off at 10:16 Market & Courthouse-1 (2161)
+     10:17 route 10 toward AVONDALE GLENWOOD UTC from Market & Courthouse-1 (2161), off at 10:44 Dodson Ave & Infantry St-0 (2260)
+     walk 0.4 min to Dodson & Bragg (2225)
+     change 1: 1.6 min of slack on paper, made in 60% of runs
+With every bus's real times known in advance: median 10:47, 90% by 10:50.
