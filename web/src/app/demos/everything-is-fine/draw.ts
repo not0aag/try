@@ -47,8 +47,10 @@ export function drawCluster(ctx: CanvasRenderingContext2D, w: number, h: number,
   const n = rep.run.nodes;
   const cx = w / 2;
   const cy = h / 2;
-  const r = Math.max(40, Math.min(w / 2 - 50, h / 2 - 58));
-  const nr = Math.max(17, Math.min(32, r * 0.24));
+  const fit = Math.min(w / 2 - 50, h / 2 - 58);
+  const nr = Math.max(17, Math.min(32, fit * 0.24));
+  // Two lines of label sit nr + 26 px beyond the top and bottom nodes; keep them on the canvas.
+  const r = Math.max(40, Math.min(fit, h / 2 - nr - 34));
   const scale = nr / 46;
   const angle = (i: number) => ((-90 + (360 * i) / n) * Math.PI) / 180;
   const pos = Array.from({ length: n }, (_, i) => [cx + r * Math.cos(angle(i)), cy + r * Math.sin(angle(i))]);

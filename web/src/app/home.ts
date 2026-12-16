@@ -9,9 +9,8 @@ import { DEMOS } from './demos';
     <h1>Try my projects</h1>
     <p class="intro">
       I'm Alen, a software engineer in Toronto. These are five of my side projects, cut down to
-      something you can poke at on a phone. The Rust ones are the same library code as in their
-      repos, compiled to WebAssembly, so the numbers you get here are the ones the command line
-      gives.
+      something you can poke at on a phone. Each one runs the library code from its repo, compiled
+      from Rust to WebAssembly, so the numbers you get here are the ones the command line gives.
     </p>
     <ul class="grid">
       @for (d of demos; track d.slug) {

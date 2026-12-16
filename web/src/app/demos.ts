@@ -42,7 +42,7 @@ export const DEMOS: Demo[] = [
     line: 'Draw a picture and get the acrylic surface that focuses sunlight into it.',
     repo: 'https://github.com/not0aag/caustics',
     card: 'cards/caustics.svg',
-    cardAlt: 'Curvature map of the Saturn slab map beside the picture of Saturn its light casts on a wall',
+    cardAlt: 'Curvature map of the Saturn slab beside the picture of Saturn its light casts on a wall',
   },
   {
     slug: 'deja-view',

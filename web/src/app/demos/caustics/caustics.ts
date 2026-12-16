@@ -39,8 +39,8 @@ const BRUSH = 14;
           <canvas
             #pad
             class="pad"
-            [width]="pad"
-            [height]="pad"
+            [width]="padSide"
+            [height]="padSide"
             aria-label="Drawing pad: draw in white on black"
             (pointerdown)="penDown($event)"
             (pointermove)="penMove($event)"
@@ -257,7 +257,7 @@ export class CausticsDemo {
     'Worker: optimal transport, the surface, the ray tracer, SSIM and the STL writer. The ' +
     "Saturn picture was drawn by the repo's own example (cargo run --release --example " +
     'saturn -- saturn.png 256) and the QR code is its docs/qr/target.png.';
-  protected readonly pad = PAD;
+  protected readonly padSide = PAD;
   protected readonly exaggerate = EXAGGERATE;
   protected readonly grids = [64, 96, 128, 160];
   protected readonly throws = [250, 500, 1000];
