@@ -1,0 +1,22 @@
+[package]
+name = "umbra-demo"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+umbra-eclipse = { git = "https://github.com/not0aag/umbra", rev = "9c7d39c20c279a1083dcf10c9926a46f12797a77" }
+wasm-bindgen = "=0.2.108"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[workspace]
